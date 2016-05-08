@@ -17,3 +17,14 @@ docker images
 ## 启动一个容器
 docker run -i -t centos /bin/bash
 
+-> 删除镜像
+docker imr image_id
+-> 删除所有镜像
+docker rmi $(docker images | grep none | awk '{print $3}' | sort -r)
+
+-> 查看所有容器
+docker ps -a
+
+-> 开启一个容器
+docker start container 
+
